@@ -1,11 +1,11 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "thegreengrocerbymef",
-  "compatibility_date": "2026-10-19",
+  "name": "the-greengrocer",
+  "compatibility_date": "2026-09-18",
   "observability": {
     "enabled": true
   },
   "assets": {
-    "directory": "./src"
+    "directory": "./build"
   }
 }

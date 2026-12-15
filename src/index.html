@@ -1,378 +1,549 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+$is-category^
 
-    <title>The Greengrocer by My Exotic Fruit | Greengrocer in Ingatestone</title>
-    <meta name="description" content="The Greengrocer by My Exotic Fruit is a local greengrocer in Stock, Essex, specialising in exceptional exotic and organic produce, including premium Japanese fruit.">
-    <link rel="icon" href="home/images/logo.png">
+$end-head^
 
-    <link rel="stylesheet" href="global-style/base.css">
-    <link rel="stylesheet" href="global-style/header.css">
-    <link rel="stylesheet" href="global-style/footer.css">
+<div class="mef">
+  <!--
+  we have a REALLY UGLY site for the greengrocer currently, so this is a rewrite of it...
+  I am also the person who made the really ugly site...
+  -->
+  <section class="$title">
+    <img src="../images/shop-in-person/banner.webp"
+      alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Essex exotic fruit shop exterior">
 
-    <link rel="stylesheet" href="home/title.css">
-    <link rel="stylesheet" href="home/summary.css">
-    <link rel="stylesheet" href="home/instagram.css">
-    <link rel="stylesheet" href="home/contact.css">
-
-    <link rel="stylesheet" href="home/contact.css">
-
-    <link rel="stylesheet" href="exotic-fruits/promo.css">
-
-    <link rel="stylesheet" href="events/events.css">
-
-    <meta property="og:title" content="The Greengrocer | Exotic Fruit & Local Greengrocer in Stock">
-    <meta property="og:description" content="Exceptional exotic and organic produce, carefully selected and available from our greengrocer in Stock, Essex.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://thegreengrocerbymef.com">
-    <meta property="og:image" content="images/logo.png">
-    <meta name="twitter:card" content="summary_large_image">
-
-    <link rel="canonical" href="https://thegreengrocerbymef.com/">
-
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "GroceryStore",
-            "name": "The Greengrocer by My Exotic Fruit",
-            "url": "https://thegreengrocerbymef.com/",
-            "image": "https://thegreengrocerbymef.com/images/logo.png",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "Unit 20, Oaklands Farm Estate, Goatsmoor Lane",
-                "addressLocality": "Ingatestone",
-                "postalCode": "CM4 9RS",
-                "addressCountry": "GB"
-            },
-            "openingHoursSpecification": [
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": [
-                        "Wednesday",
-                        "Thursday",
-                        "Friday",
-                        "Saturday"
-                    ],
-                    "opens": "10:00",
-                    "closes": "16:00"
-                }
-            ]
-        }
-    </script>
-</head>
-<body>
-    <header>
-        <div class="left">
-            <a href="">
-                <img loading="lazy" src="home/images/greengrocer-logo.svg" alt="The Greengrocer">
-            </a>
-        </div>
-
-        <div class="right">
-            <button id="mobile-nav">
-                ☰
-            </button>
-
-            <div class="nav-bar">
-                <a href="" class="selected-header">Home</a>
-                <a href="events">Events</a>
-                <a href="exotic-fruits">Exotic fruits</a>
-                <a href="japanese-fruits">Japanese fruits</a>
-                <a href="organic-produce">Organic</a>
-                <a href="chocolate">Chocolate room</a>
-                <a href="questions">Questions</a>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <section class="title">
-            <!-- some stackoverflow guy said capitalizing the P fixes autoplay, and i think it actually worked, i didnt think it would so i didnt save the link. -->
-            <video autoPlay muted disablepictureinpicture playsinline loop poster="home/images/greengrocerinterior.webp">
-                <source src="home/images/greengrocer.webm" type="video/webm">
-                Your browser does not support the video tag.
-            </video>
-
-            <div class="title-content">
-                <h1>
-                    The Greengrocer
-                    <br><i class="reimagined">by My Exotic Fruit.</i>
-                </h1>
-
-                <h3>
-                    <a href="exotic-fruits">Exotic fruits</a>,
-                    premium <a href="japanese-fruits">Japanese fruits</a>,
-                    <a href="organic-produce">organic produce</a>
-                    and soon a
-                    <a href="chocolate">chocolate room</a>,
-                    all in a friendly local shop.
-                </h3>
-
-                <a href="events">
-                    <button class="a">Events</button>
-                </a>
-
-                <a href="questions">
-                    <button class="b">Questions</button>
-                </a>
-            </div>
-        </section>
-
-        <section class="banner-text center-div">
-            <h2><a href="chocolate" class="clickable invert">Chocolate room</a> coming soon!</h2>
-        </section>
-        <section class="summary">
-            <h2>Quality you can taste</h2>
-            <h1>More than just a greengrocer</h1>
-
-            <div class="grid">
-                <div>
-                    <img loading="lazy" src="home/images/globe.svg" alt="global">
-                    <h2>Sourced globally</h2>
-                    <p>
-                        Our extensive network of trusted growers allows us to source the world’s finest organic exotic fruits from their origins.
-                        We carefully select each variety for its exceptional flavour, freshness, and rarity, delivering
-                        a collection of remarkable produce that celebrates the diversity of nature’s finest offerings.
-                    </p>
-                </div>
-
-                <div>
-                    <img loading="lazy" src="home/images/leaves.svg" alt="hand picked">
-                    <h2>Hand-picked</h2>
-                    <p>
-                        We believe exceptional fruit deserves exceptional attention.
-                        Each delivery is meticulously reviewed, with only the finest pieces selected for our shelves.
-                        Our dedication to quality ensures that every fruit we offer meets our exacting
-                        standards for taste, freshness, and presentation.
-                    </p>
-                </div>
-
-                <div>
-                    <img loading="lazy" src="home/images/heart.svg" alt="personal">
-                    <h2>Personal service</h2>
-                    <p>
-                        Every customer receives a warm and personal experience from the moment they visit.
-                        We take the time to understand your preferences, offer expert advice,
-                        and share our passion for exceptional fruit,
-                        creating a level of service that goes beyond the ordinary greengrocer.
-                    </p>
-                </div>
-
-                <div>
-                    <img loading="lazy" src="home/images/shop.svg" alt="shop">
-                    <h2>Trusted business</h2>
-                    <p>
-                        By the same team behind <a href="https://myexoticfruit.com" class="clickable">My Exotic Fruit</a>,
-                        we bring years of experience sourcing exceptional exotic fruit for
-                        discerning customers and prestigious retailers, including Harrods.
-                        Our knowledge, relationships, and commitment to quality allow us
-                        to offer the same outstanding standards directly to you.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section class="contact">
-            <img loading="lazy" class="side-image" src="home/images/mural.webp" alt="mural">
-
-            <div class="contact-content">
-                <h2>Visit our shop</h2>
-                <h1>Come and experience<br>the <i>difference</i></h1>
-
-                <p>
-                    Visit The Greengrocer in Stock, Essex, to discover produce
-                    packed with flavour. From everyday essentials and traditional favourites
-                    to rare exotic fruit and seasonal finds, we hope you'll rediscover
-                    something old and experience something new.
-
-                    <br><br>
-                    We try our best to source produce our local community will love
-                    in the highest quality available!
-                    If you have spare time please pay us a visit, you will not regret it.
-                    We supply unforgetable produce you will not find anywhere else nearby.
-                </p>
-
-                <div class="contact-detail">
-                    <img loading="lazy" src="home/images/map-point.svg" alt="map">
-                    <p>
-                        The Greengrocer Unit 20 Oaklands Farm Estate
-                        <br>Goatsmoor Lane, Stock Ingatestone CM4 9RS
-                    </p>
-                </div>
-
-                <div class="contact-detail">
-                    <img loading="lazy" src="home/images/clock-4pm.svg" alt="clock">
-                    <p>
-                        Wednesday – Saturday
-                        <br>10am – 4pm
-                    </p>
-                </div>
-
-                <a href="https://www.google.com/maps?cid=353630396139914046" target="_blank">
-                    <button>
-                        Get Directions
-                    </button>
-                </a>
-            </div>
-        </section>
-
-        <section class="promo events-grid">
-            <h1>Too far to travel?</h1>
-            <div class="promo-grid">
-                <div class="box exotic-fruits-button-bg">
-                    <h1>Explore our online shop</h1>
-                    <p>
-                        We also sell a wide variety of exotic fruits online,
-                        with many fruits you cannot find in the greengrocer!
-                        Enter a whole new world of flavour, with our online shop.
-                    </p>
-                    <a href="https://myexoticfruit.com/" target="_blank">
-                        <button>Here</button>
-                    </a>
-                </div>
-                <div class="box blog">
-                    <h1>Keep up to date with us</h1>
-                    <p>
-                        Discover the world of exotic fruit through
-                        our latest stories, guides and inspiration.
-                        Learn about unique varieties, where they come from,
-                        and the best ways to enjoy them.
-                    </p>
-                    <a href="https://myexoticfruit.com/blog" target="_blank">
-                        <button>Our blog</button>
-                    </a>
-                    <a href="https://mailchi.mp/myexoticfruit/the-greengrocer-newsletter" target="_blank">
-                        <button>Our newsletter</button>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section class="contact">
-            <div class="contact-content">
-                <h2>Events</h2>
-                <h1>Fun for the whole family!</h1>
-
-                <h3>
-                    Our events feature food and drinks,
-                    a fun game or challenge,
-                    as well as discounts on our shop items,
-                    all free to come down and enjoy!
-                </h3>
-
-                <a href="events">
-                    <button>
-                        Explore our events
-                    </button>
-                </a>
-
-                <a href="https://mailchi.mp/myexoticfruit/the-greengrocer-newsletter" target="_blank">
-                    <button>Get notified</button>
-                </a>
-            </div>
-            <img loading="lazy" class="side-image" src="events/images/events%20banner.webp" alt="events banner">
-        </section>
-
-        <section class="promo">
-            <h1>Looking for a gift?</h1>
-            <h2><a href = "questions#contact-us" class="clickable">Contact us</a> to arrange a pickup <br>of a fruit platter or basket!</h2>
-
-            <p></p>
-
-            <div class="events-carousel">
-
-                <div class="events-slider">
-                    <div class="events-track">
-                        <div class="event-slide">
-                            <img src="home/images/fruit%20platters.webp" alt="fruit platters">
-
-                            <button class="events-arrow events-prev" aria-label="Previous event"></button>
-                            <button class="events-arrow events-next" aria-label="Next event"></button>
-                        </div>
-
-                        <div class="event-slide" data-date="2026-07-31">
-                            <img src="home/images/gift%20baskets.webp" alt="gift baskets">
-
-                            <button class="events-arrow events-prev" aria-label="Previous event"></button>
-                            <button class="events-arrow events-next" aria-label="Next event"></button>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="instagram">
-            <!-- Elfsight Instagram Feed | The Greengrocer Website Widget -->
-            <script src="https://elfsightcdn.com/platform.js" async></script>
-            <!-- !WIDGET! -->
-            <div class="elfsight-app-1849cf81-b720-401b-b395-84a1c28e033d" data-elfsight-app-lazy></div>
-        </section>
-    </main>
-
-    <footer>
+    <h1 class="title">Shop in person</h1>
+    <div class="$promo">
+      <div>
         <div>
-            <a href="">
-                <img loading="lazy" class="black-image" src="home/images/greengrocer-logo.svg" alt="The Greengrocer">
-            </a>
-            <ul class="socials">
-                <li>
-                    <a href="https://www.instagram.com/thegreengrocerbymef/" target="_blank">
-                        <img loading="lazy" src="home/images/instagram.svg" alt="instagram">
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.facebook.com/thegreengrocerbymef/" target="_blank">
-                        <img loading="lazy" src="home/images/facebook.svg" alt="facebook">
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.tiktok.com/@thegreengrocerbymef/" target="_blank">
-                        <img loading="lazy" src="home/images/tiktok.svg" alt="tiktok">
-                    </a>
-                </li>
-            </ul>
+          <h2>The Greengrocer, by My Exotic Fruit</h2>
+          <p>
+            <a href="https://thegreengrocerbymef.com/exotic-fruits">Exotic fruits</a>,
+            <a href="https://thegreengrocerbymef.com/japanese-fruits">premium Japanese fruits</a>,
+            <a href="https://thegreengrocerbymef.com/organic-produce">organic produce</a>
+            and a
+            <a href="https://thegreengrocerbymef.com/chocolate">chocolate room</a>,
+            all in a friendly local shop.
+          </p>
+          <!-- 
+          completely unrelated to this, but Tom Scott is on a tour around England;
+          his video in Essex happened to be on a strawberry farm,
+          in which theres a very short segment on Medlar fruit which he'd never heard of!
+          Which means its possible that we have better fruit knowledge than trivia expert Tom Scott
+          -->
+          <p>
+            If you're close, you can save on the delivery cost
+            and have a more exciting experience.
+            Being able to see all our exotic and high quality fruits with our expert
+            shopkeepers to guide you is worth the visit!
+          </p>
+          <a class="button" href="https://thegreengrocerbymef.com/questions/">Learn more here</a>
         </div>
+      </div>
+      <div>
         <div>
-            <h3>Shop</h3>
-            <ul>
-                <li><a href="exotic-fruits">Exotic fruits</a></li>
-                <li><a href="japanese-fruits">Japanese fruits</a></li>
-                <li><a href="organic-produce">Organic produce</a></li>
-                <li><a href="chocolate">Chocolate room</a></li>
-            </ul>
+          <h2>Fun for the whole family!</h2>
+          <p>
+            Our events are fun for the whole family,
+            generally featuring free food and drinks, a fun game or challenge,
+            and a display of seasonal produce with discounts!
+          </p>
+          <p>
+            We hope while you enjoy our events you come in to the shop to enjoy
+            our specialist produce.
+          </p>
+          <a class="button" href="https://thegreengrocerbymef.com/events/">View events here</a>
         </div>
-        <div>
-            <h3>Company</h3>
-            <ul>
-                <li><a href="events">Events</a></li>
-                <li><a href="questions#faq">FAQ</a></li>
-                <li><a href="questions#contact-us">Contact us</a></li>
-                <li><a href="https://www.google.com/maps?cid=353630396139914046" target="_blank">Find Us</a></li>
-            </ul>
-        </div>
-        <div>
-            <h3>Visit</h3>
-            <ul>
-                <li>
-                    <img loading="lazy" src="home/images/map-point.svg" alt="map">
-                    <a href="https://www.google.com/maps?cid=353630396139914046" target="_blank">
-                        Goatsmoor Lane, CM4 9RS
-                        <br>Unit 20, Oaklands Farm Estate
-                    </a>
-                </li>
-                <li>
-                    <img loading="lazy" src="home/images/clock-4pm.svg" alt="clock">
-                    Wednesday – Saturday
-                    <br>10am – 4pm
-                </li>
-            </ul>
-        </div>
-    </footer>
+      </div>
+    </div>
+  </section>
 
-    <script src="global-style/header.js"></script>
-    <script src="events/index.js"></script>
-</body>
-</html>
+  <section class="centered">
+    <h2>More than just a greengrocer</h2>
+    <div class="$split">
+      <div>
+        <div class="logos">
+          <img src="../images/icons/globe.svg" loading="lazy" alt="">
+        </div>
+        <h3>Sourced globally</h3>
+        <p>
+          Our extensive network of trusted growers allows us to source the world’s finest organic exotic fruits from
+          their origins. We carefully select each variety for its exceptional flavour, freshness, and rarity, delivering
+          a collection of remarkable produce that celebrates the diversity of nature’s finest offerings.
+        </p>
+      </div>
+      <div>
+        <div class="logos">
+          <img src="../images/icons/leaves.svg" loading="lazy" alt="">
+        </div>
+        <h3>Hand-picked</h3>
+        <p>
+          We believe exceptional fruit deserves exceptional attention. Each delivery is meticulously reviewed, with only
+          the finest pieces selected for our shelves. Our dedication to quality ensures that every fruit we offer meets
+          our exacting standards for taste, freshness, and presentation.
+        </p>
+      </div>
+      <div>
+        <div class="logos">
+          <img src="../images/icons/heart.svg" loading="lazy" alt="">
+        </div>
+        <h3>Personal service</h3>
+        <p>
+          Every customer receives a warm and personal experience from the moment they visit. We take the time to
+          understand your preferences, offer expert advice, and share our passion for exceptional fruit, creating a
+          level of service that goes beyond the ordinary greengrocer.
+        </p>
+      </div>
+      <div>
+        <div class="logos">
+          <img src="../images/icons/shop.svg" loading="lazy" alt="">
+        </div>
+        <h3>Trusted business</h3>
+        <p>
+          By the same team behind <a href="https://myexoticfruit.com" class="clickable">My Exotic Fruit</a>,
+          we bring years of experience sourcing exceptional exotic fruit for
+          discerning customers and prestigious retailers, including Harrods.
+          Our knowledge, relationships, and commitment to quality allow us
+          to offer the same outstanding standards directly to you.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="$blocks">
+    <div class="side-block">
+      <slider-block>
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/1.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/2.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/3.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/4.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/5.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/6.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/7.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/8.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/9.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/10.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/11.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/shop-tour/12.webp"
+            alt="The Greengrocer by My Exotic Fruit Stock Ingatestone Interior Buy Exotic Fruits Essex">
+        </slider-item>
+      </slider-block>
+    </div>
+    <div class="hero-block">
+      <h2>About us</h2>
+      <p>
+        Visit The Greengrocer in Stock, Essex, to discover produce packed with flavour. From everyday essentials and
+        traditional favourites to rare exotic fruit and seasonal finds, we hope you'll rediscover something old and
+        experience something new.
+      </p>
+      <p>
+        We try our best to source produce our local community will love in the highest quality available! If you have
+        spare time please pay us a visit, you will not regret it. We supply unforgetable produce you will not find
+        anywhere else nearby.
+      </p>
+
+      <p class="icon">
+        <img src="../images/icons/map-point.svg" loading="lazy" alt="map">
+        The Greengrocer Unit 20 Oaklands Farm Estate<br>
+        Goatsmoor Lane, Stock Ingatestone CM4 9RS
+      </p>
+      <p class="icon">
+        <img src="../images/icons/clock.svg" loading="lazy" alt="clock">
+        Wednesday &mdash; Saturday<br>
+        10am &mdash; 4pm
+      </p>
+    </div>
+  </section>
+
+  <section class="$blocks">
+    <div class="side-block">
+      <h2>Exotic fruits</h2>
+      <p>
+        Our exotic fruits are about discovering incredible flavours, not simply discovering something unusual.
+        We look for exceptional varieties from the places where they grow best,
+        bringing together fruits with distinctive tastes, textures and aromas that are genuinely worth seeking out.
+      </p>
+      <p>
+        And sometimes the fruit you try out of curiosity becomes your new favourite.
+      </p>
+      <a class="button" href="#">Shop online</a>
+    </div>
+    <div class="hero-block $gallery">
+      <div class="track">
+        $ditto
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/bat-nut.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/Buddhas-Hand.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/curuba.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/Durian.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/gac.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/granadilla-passionfruit.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/kent-mango.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/kolikottu-bananas.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/kumquat.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/langra-mango.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/onix-blood-orange.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/pepino-melon.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/rambutan.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/red-dragon-fruit.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/Soursop.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/sugar-apple.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/turkish-persimmon.webp">
+        <img alt="Exotic fruit at The Greengrocer by My Exotic Fruit"
+          src="../images/shop-in-person/exotic-fruits/yellow-pitahaya.webp">
+        ditto^
+      </div>
+    </div>
+  </section>
+
+  <section class="$blocks">
+    <div class="side-block">
+      <img src="../images/shop-in-person/organic.webp" alt="">
+    </div>
+    <div class="hero-block">
+      <h2>Organic produce</h2>
+      <p>
+        Local organic produce is a large part of our shop,
+        despite us generally specialising in sourcing from far abroad.
+        Here at The Greengrocer we work closely with organic farmers.
+      </p>
+      <p>
+        Organic produce is farmed without the use of artificial chemicals, hormones, or genetically modified organisms.
+        It is considered better for you and better for the planet.
+        Farming organically
+        <a
+          href="https://oxfordcentre.uk/resources/environmental-agriculture/how-organic-farming-helps-reduce-environmental-pollution/">
+          helps reduce environmental pollution</a>,
+        and studies suggest that foods grown organically may be
+        <a href="https://pubmed.ncbi.nlm.nih.gov/21929333/">more nutritious</a>.
+      </p>
+      <p>
+        Often the benefits of organic produce is overstated.
+        The general consensus is:
+        <q><a href="https://www.healthline.com/nutrition/what-is-organic-food">it's not clear if going organic has
+            additional health benefits</a></q>
+        but it
+        <q><a href="https://www.healthline.com/nutrition/what-is-organic-food">may reduce your exposure to artificial
+            chemicals, added hormones, and antibiotic-resistant bacteria.</a></q>
+      </p>
+      <!--
+      I feel like this is the bit where im supposed to subtly fear monger.
+      "abestos and plastic were used for years without question, why wouldnt pesticides be just as bad!!!"
+      -->
+      <a class="button" href="https://www.bbc.co.uk/articles/c24rm0d3993o">Read a BBC article</a>
+    </div>
+  </section>
+
+  <!-- ripped 1:1 from the Japanese fruits page -->
+  <section class="$blocks">
+    <div class="side-block">
+      <h2>Japanese fruits</h2>
+      <h3>A taste of luxury</h3>
+      <p>
+        Our prestigious
+        <a href="#">Japanese range</a>
+        represents just a glimpse into what we offer. Renowned for their meticulous
+        cultivation and flawless presentation, each piece is an experience in its own right.
+      </p>
+      <h3>Tried and trusted</h3>
+      <p>
+        We have been trusted by global luxury fashion houses, royalty and some of the world's most recognised names to
+        source exceptional produce. You can explore our work with brands
+        <a href="$EKM-WORKING-WITH-BRANDS-LINK^">here</a>
+        and learn more about who we are
+        <a href="$EKM-ABOUT-US-LINK^">here</a>!
+      </p>
+
+      <a class="button" href="#">Learn more</a>
+    </div>
+    <div class="$gallery hero-block">
+      <div class="track">
+        $ditto
+        <img src="../images/japanese-fruits/products/Beniou-Cherry.webp" alt="">
+        <img src="../images/japanese-fruits/products/Crown-Melon.webp" alt="">
+        <img src="../images/japanese-fruits/products/Miyazaki-Mango.webp" alt="">
+        <img src="../images/japanese-fruits/products/Sun-Fuji-Apple.webp" alt="">
+        <img src="../images/japanese-fruits/products/Supremo-Melon.webp" alt="">
+        <img src="../images/japanese-fruits/products/Royal-Wine-Grapes.webp" alt="">
+        ditto^
+      </div>
+    </div>
+  </section>
+
+  <section class="$blocks">
+    <div class="side-block">
+      <slider-block>
+        <slider-item>
+          <img src="../images/shop-in-person/chocolate-room/1.webp"
+            alt="The Chocolate room in The Greengrocer Essex buy Chocolate">
+        </slider-item>
+        <slider-item>
+          <img src="../images/shop-in-person/chocolate-room/2.webp"
+            alt="The Chocolate room in The Greengrocer Essex buy Chocolate">
+        </slider-item>
+        <slider-item>
+          <img src="../images/shop-in-person/chocolate-room/3.webp"
+            alt="The Chocolate room in The Greengrocer Essex buy Chocolate">
+        </slider-item>
+        <slider-item>
+          <img src="../images/shop-in-person/chocolate-room/4.webp"
+            alt="The Chocolate room in The Greengrocer Essex buy Chocolate">
+        </slider-item>
+        <slider-item>
+          <img src="../images/shop-in-person/chocolate-room/5.webp"
+            alt="The Chocolate room in The Greengrocer Essex buy Chocolate">
+        </slider-item>
+        <slider-item>
+          <img src="../images/shop-in-person/chocolate-room/6.webp"
+            alt="The Chocolate room in The Greengrocer Essex buy Chocolate">
+        </slider-item> <slider-item>
+          <img src="../images/shop-in-person/chocolate-room/7.webp"
+            alt="The Chocolate room in The Greengrocer Essex buy Chocolate">
+        </slider-item>
+      </slider-block>
+    </div>
+    <div class="hero-block">
+      <h2>The chocolate room</h2>
+      <p>
+        From beautifully presented artisan chocolates to the most gorgeous gifts and indulgent treats,
+        there's so much to discover.
+      </p>
+      <p>
+        We have hot chocolate, chocolate bars,
+        dark chocolate, white chocolate, mint chocolate, matcha chocolate,
+        crisps flavoured chocolate, chocolate covered fruits, chocolate flavoured fruits,
+        chocolate gift boxes, a chocolate chest, chocolate bonbons, chocolate truffles,
+        a chocolate tree, chocolate sardines...
+        the list goes on like bubba listing types of shrimp.
+        <!-- the list would be considerably shorter if i didnt use the word "chocolate" for every item :sob: -->
+      </p>
+
+      <a class="button" href="https://www.instagram.com/thegreengrocerbymef">Follow our Instagram</a>
+    </div>
+  </section>
+
+  <section class="$blocks">
+    <div class="hero-block">
+      <h2>Looking for a gift?</h2>
+      <p>
+        Place your order inside and collect the next day or
+        <a href="https://thegreengrocerbymef.com/questions#contact-us">contact us</a>
+        to arrange in advance!
+        We offer gift baskets and fruit platters starting from &pound;50.
+      </p>
+
+      <h3>Gift baskets</h3>
+      <p>
+        Wow a loved one with our vibrant exotic fruit selections
+        carefully presented in a wicker basket.
+        Whether you need it for a birthday or another special occasion,
+        these are the perfect present.
+      </p>
+
+      <h3>Fruit platters</h3>
+      <p>
+        A delicious combination of prepared fruits,
+        beautifully presented, ready to share
+        or put on the table for your special occasion.
+      </p>
+
+      <a class="button" href="#">Shop online</a>
+      <a class="button" href="#" target="_blank">Contact us</a>
+    </div>
+    <div class="side-block">
+      <slider-block>
+        <slider-item>
+          <img src="../images/shop-in-person/fruit-displays/1.webp"
+            alt="Gift baskets at The Greengrocer by My Exotic Fruit">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/fruit-displays/2.webp"
+            alt="Fruit platters at The Greengrocer by My Exotic Fruit">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/fruit-displays/3.webp"
+            alt="Gift baskets at The Greengrocer by My Exotic Fruit">
+        </slider-item>
+
+        <slider-item>
+          <img src="../images/shop-in-person/fruit-displays/4.webp"
+            alt="Fruit platters at The Greengrocer by My Exotic Fruit">
+        </slider-item>
+      </slider-block>
+    </div>
+  </section>
+
+  <section class="$instagram">
+    <!-- Elfsight Instagram Feed | The Greengrocer Website Widget -->
+    <script src="https://elfsightcdn.com/platform.js" async></script>
+    <div class="elfsight-app-1849cf81-b720-401b-b395-84a1c28e033d" data-elfsight-app-lazy></div>
+  </section>
+
+  <section class="$split">
+    <div>
+      <h2>FAQ</h2>
+      <p class="centered">Feel free to contact us if you have any questions!</p>
+
+      <div class="$questions">
+        <details>
+          <summary>Can I reserve a particular fruit before visiting?</summary>
+          <p>
+            Yes, if you are looking for something specific, we recommend contacting us beforehand. We can let you know
+            availability and, where possible, reserve items for collection.
+          </p>
+        </details>
+
+        <details>
+          <summary>Is there parking available?</summary>
+          <p>
+            The is a huge area of free parking on the estate!
+          </p>
+        </details>
+
+        <details>
+          <summary>Where are you located?</summary>
+          <p>
+            We are located at
+            <a class="clickable" href="https://www.google.com/maps?cid=353630396139914046" target="_blank">
+              Oaklands Farm Estate, Goatsmoor Lane, CM4 9RS
+            </a>.
+          </p>
+        </details>
+
+        <details>
+          <summary>Can I be suggested fruit?</summary>
+          <p>
+            Feel free to quiz our shop keepers, they have an encyclepic knowledge of the fruits we sell,
+            we are happy to explain how to cut, prepare, store of enjoy any fruit!
+            We can also suggest fruits based on your preferences, whether you enjoy sweet, sour, tropical, or unusual
+            flavours.
+          </p>
+        </details>
+      </div>
+    </div>
+    <div class="$contact-form">
+      <h2 id="contact-us">Contact us</h2>
+      <p class="centered">
+        <a href="mailto:info@myexoticfruit.com" target="_blank">info@myexoticfruit.com</a>
+        |
+        <a href="tel:01277 809810">+44&nbsp;01277&nbsp;809810</a>
+        <br>
+        <a href="https://maps.app.goo.gl/6iptGSnet5fAoUn28">
+          Unit 3, Oaklands Farm Estate, Goatsmoor Lane,
+          Stock CM4 9RS
+        </a>
+      </p>
+
+      <!-- contact form from ekm themselves, how kind! -->
+      <form action="index.asp?function=FORMMAIL" method="POST">
+        <input name="Name" type="text" value="" placeholder="Name">
+        <input name="EmailAddress" type="email" value="" placeholder="Email Address">
+        <textarea name="Message" type="text" value="" placeholder="Message"></textarea>
+        <!-- sitekey stolen from EKM, im sure thats fine... -->
+        <div class="g-recaptcha" data-sitekey="6Lc4A80sAAAAABRi3dMVxbGyjyQEPZnhjlum6r4r"></div>
+        <button type="submit">Send</button>
+
+        <!-- HIDDEN -->
+        <input name="fieldorder" type="hidden" value="[Name],[EmailAddress],[Message]">
+        <input name="requiredfields" type="hidden" value="[Name],[EmailAddress]"> <input name="subject" type="hidden"
+          value="Email enquiry from your website">
+      </form>
+    </div>
+    <div>
+      <h2>Events</h2>
+      <p class="centered">
+        Join us for seasonal events filled with exotic fruit, tastings, games and special offers.
+      </p>
+      <p class="icon">
+        <img src="../images/icons/apple.svg" alt="apple">
+        Free food &amp; drinks<br>
+        Come hungry.
+      </p>
+      <p class="icon">
+        <img src="../images/icons/watermelon.svg" alt="watermelon">
+        Free fruit tastings<br>
+        Try something new.
+      </p>
+      <p class="icon">
+        <img src="../images/icons/trophy.svg" alt="trophy">
+        Free games &amp; challenges<br>
+        Fancy your chances?
+      </p>
+      <p class="icon">
+        <img src="../images/icons/price-tag.svg" alt="price-tag">
+        Special offers<br>
+        Event-day only.
+      </p>
+      <p class="icon">
+        <img src="../images/icons/family.svg" alt="family">
+        Fun for the whole family<br>
+        Bring everyone along.
+      </p>
+
+      <a class="button" href="https://thegreengrocerbymef.com/events/">View events</a>
+      <a class="button" href="https://mailchi.mp/myexoticfruit/the-greengrocer-newsletter">Get notified</a>
+    </div>
+  </section>
+</div>
