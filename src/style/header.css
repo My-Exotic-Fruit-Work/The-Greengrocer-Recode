@@ -1,14 +1,15 @@
 .\$header {
-  .nav-bar {
-    text-align: center;
-    padding: 32px;
-    display: flex;
-    justify-content: center;
+  text-align: center;
+  height: 100px;
 
-    gap: 32px;
+  .logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100px;
+  }
 
-    .selected-header {
-      text-decoration: none;
-    }
+  .selected-header {
+    text-decoration: none;
   }
 }

@@ -42,7 +42,7 @@ function getNavBar(currentFile, files) {
       ` href="${redirect ? redirect[1] : "../".repeat(currentFile.pathCount) + path}"`;
 
     // create an `a` tag with the name of the folder containing the index.html
-    navElements += `<div><h3><a${selectedHeader}${href}>${getDisplayName(otherFile)}</a></h3></div>\n`
+    navElements += `<nav><a${selectedHeader}${href}>${getDisplayName(otherFile)}</a></nav>\n`
 
   }
 
