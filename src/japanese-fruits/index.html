@@ -243,7 +243,7 @@ $end-head^
 <section class="$split">
   <!-- todo: placeholder text here -->
   <div class="$questions">
-    <h3>Some of our selection</h3>
+    <h2>Some of our selection</h2>
 
     <details>
       <summary>Musk melon</summary>
@@ -380,7 +380,7 @@ $end-head^
     </details>
   </div>
   <div>
-    <h3>Japanese juice</h3>
+    <h2>Japanese juice</h2>
 
     <p>
       Japanese fruit is renowned for its exceptional flavour, and our premium
@@ -405,7 +405,32 @@ $end-head^
       quality of Japanese fruit in a way you won't find anywhere else.
     </p>
   </div>
-  <div>
-    <h3>Japanese juice</h3>
+  <div class="$contact-form">
+    <h2 id="contact-us">Contact us</h2>
+    <p>
+      Email us at
+      <a href="mailto:thegreengrocer@myexoticfruit.com" target="_blank">thegreengrocer@myexoticfruit.com</a>
+      calls us at
+      <a href="tel:01277 413773">+44&nbsp;01277&nbsp;413773</a>
+      visit us at
+      <a href="https://maps.app.goo.gl/28CWWgpaxZBCti2k7">
+        Goatsmoor Lane, CM4 9RS
+        Unit 20, Oaklands Farm Estate
+      </a>
+      or use the contact form below!
+    </p>
+
+    <!-- contact form from ekm themselves, how kind! -->
+    <form action="?function=FORMMAIL" method="POST">
+      <input name="Name" type="text" value="" placeholder="Name">
+      <input name="EmailAddress" type="email" value="" placeholder="Email Address">
+      <textarea name="Message" type="text" value="" placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+
+      <!-- HIDDEN -->
+      <input name="fieldorder" type="hidden" value="[Name],[EmailAddress],[Message]">
+      <input name="requiredfields" type="hidden" value="[Name],[EmailAddress]"> <input name="subject" type="hidden"
+        value="Email enquiry from your website">
+    </form>
   </div>
 </section>
