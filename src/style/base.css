@@ -87,6 +87,9 @@ body {
 
   --logo-grid-span: 90%;
 
+  --header-logo-left: 50%;
+  --header-x-transform: -50%;
+
   @media (min-width: 1300px) {
     --promo-text-width: 70%;
 
@@ -109,6 +112,9 @@ body {
     --story-margin: 10%;
 
     --logo-grid-span: 70%;
+
+    --header-logo-left: 10px;
+    --header-x-transform: 0;
   }
 }
 

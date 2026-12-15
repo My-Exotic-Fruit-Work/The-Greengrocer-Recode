@@ -42,7 +42,7 @@ function getNavBar(currentFile, files) {
       ` href="${redirect ? redirect[1] : "../".repeat(currentFile.pathCount) + path}"`;
 
     // create an `a` tag with the name of the folder containing the index.html
-    navElements += `<nav><a${selectedHeader}${href}>${getDisplayName(otherFile)}</a></nav>\n`
+    navElements += `<b><a${selectedHeader}${href}>${getDisplayName(otherFile)}</a></b>\n`
 
   }
 
@@ -53,14 +53,14 @@ function getDescription(head) {
   const descriptionText = head.match(/\$description:(.*?)\^/s)
   if (!descriptionText) return "Lorem ipsum"
 
-  return descriptionText[1];
+  return descriptionText[1].trim();
 }
 
 function getPromo(head) {
   const promoText = head.match(/\$promo:(.*?)\^/s)
   if (!promoText) return "Lorem ipsum"
 
-  return promoText[1];
+  return promoText[1].trim();
 }
 
 function getDisplayName(file) {
