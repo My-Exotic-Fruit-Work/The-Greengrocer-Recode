@@ -1,7 +1,7 @@
 {
-  "name": "my-exotic-fruit",
+  "name": "the-greengrocer",
   "version": "1.0.0",
-  "description": "a website for the my exotic fruit business",
+  "description": "a website for The Greengrocer by My Exotic Fruit",
   "main": "build.js",
   "type": "commonjs",
   "author": "Jack Scales",

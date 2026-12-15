@@ -1,0 +1,17 @@
+  .\$blocks {
+    margin-block: 16px;
+    display: var(--flex);
+    gap: 16px;
+    align-items: center;
+    justify-content: space-around;
+
+    .side-block {
+      margin-inline: auto;
+      width: var(--side-block-width);
+    }
+
+    .hero-block {
+      margin-inline: auto;
+      width: var(--hero-block-width);
+    }
+  }

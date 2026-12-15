@@ -1,0 +1,36 @@
+.\$gallery {
+  padding-block: 16px;
+  overflow: hidden;
+
+  mask-image: linear-gradient(to right,
+      transparent 0%,
+      black 0%,
+      black 100%,
+      transparent 100%);
+
+  .track {
+    display: flex;
+    width: max-content;
+    animation: scroll 25s linear infinite;
+
+    gap: 16px;
+
+    >* {
+      text-align: center;
+      max-width: var(--gallery-image-width);
+      width: var(--gallery-image-width);
+
+      transition: transform 0.3s;
+
+      &:hover {
+        transform: scale(1.1);
+      }
+    }
+  }
+}
+
+@keyframes scroll {
+  100% {
+    transform: translateX(-50%);
+  }
+}

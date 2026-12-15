@@ -1,0 +1,10 @@
+.\$split {
+  margin: 16px;
+  display: var(--grid);
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+
+  >div {
+    padding-inline: 5%;
+    padding-block: var(--split-padding);
+  }
+}

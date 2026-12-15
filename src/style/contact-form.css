@@ -1,0 +1,30 @@
+.\$contact-form {
+  max-width: 90%;
+  margin-inline: auto;
+
+  .label {
+    display: none;
+  }
+
+  input,
+  textarea {
+    display: block;
+
+    padding-block: 10px;
+    margin-block: 16px;
+
+    border: 1px solid var(--grey-tint);
+  }
+
+  textarea {
+    min-height: 100px;
+    resize: vertical;
+  }
+
+  input,
+  textarea {
+    max-width: 100%;
+    width: calc(100% - 10px);
+    padding-left: 10px;
+  }
+}

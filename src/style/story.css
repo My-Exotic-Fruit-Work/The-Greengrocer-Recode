@@ -1,0 +1,23 @@
+.\$story {
+  display: var(--flex);
+  flex-wrap: wrap;
+
+  >div {
+    flex: 0 0 var(--story-width);
+    max-width: var(--story-width);
+    margin-inline: auto;
+    height: fit-content;
+
+    img {
+      margin-inline: auto;
+    }
+  }
+
+  >:nth-child(even) {
+    margin-top: var(--story-margin);
+
+    &:not(:last-child) {
+      margin-bottom: calc(-1 * var(--story-margin));
+    }
+  }
+}

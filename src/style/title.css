@@ -1,0 +1,53 @@
+.mef .\$title {
+  position: relative;
+  padding-top: 60px;
+  padding-bottom: 36px;
+  overflow-y: clip;
+
+  img {
+    position: absolute;
+
+    width: 100vw;
+    max-width: none;
+
+    left: 50%;
+    transform: translateX(-50%);
+
+    top: 0;
+    /* todo: ekm forces all images to have "height: auto !important"; */
+    height: 100% !important;
+
+    object-fit: cover;
+    object-position: center;
+
+    scale: 1.1;
+
+    overflow-y: hidden;
+    z-index: -2;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    left: calc((100% - 100vw) / 2);
+    width: 100vw;
+
+    background: var(--grey-tint);
+    z-index: -1;
+  }
+
+  .title-content {
+    border: 1px solid white;
+    padding-inline: 12px;
+    margin-inline: 10%;
+
+    text-align: center;
+    color: white;
+  }
+
+  .title {
+    text-align: center;
+    color: white;
+  }
+}

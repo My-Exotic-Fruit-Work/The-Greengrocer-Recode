@@ -1,0 +1,46 @@
+.\$promo {
+  margin: 1%;
+  align-items: stretch;
+  display: var(--flex);
+  gap: 32px;
+
+  >div {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    max-width: var(--split-width);
+    margin-inline: auto;
+
+    padding-block: 16px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    >div {
+      filter: invert(1);
+
+      margin-left: 5%;
+      max-width: var(--promo-text-width);
+    }
+
+    .icon {
+      width: 100%;
+      object-fit: contain;
+
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+
+      z-index: -2;
+    }
+  }
+}

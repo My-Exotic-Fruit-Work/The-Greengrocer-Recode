@@ -1,0 +1,30 @@
+.\$questions {
+  margin-top: 16px;
+
+  details {
+    padding-block: 16px;
+
+    border-bottom: 1px solid var(--grey-tint);
+
+    &:first-of-type {
+      border-top: 1px solid var(--grey-tint);
+    }
+
+    summary {
+      user-select: none;
+      display: flex;
+      justify-content: space-between;
+
+      margin-right: 16px;
+
+      &::after {
+        content: "+";
+      }
+    }
+
+    &[open] summary::after {
+      /* EMDASH!!! (looks nicer than - sadly) */
+      content: "−";
+    }
+  }
+}
