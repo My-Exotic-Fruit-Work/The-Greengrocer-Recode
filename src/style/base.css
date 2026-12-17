@@ -153,6 +153,10 @@ span {
 a {
   color: var(--green);
   text-decoration: underline;
+
+  &:hover {
+    filter: opacity(0.5)
+  }
 }
 
 img {
