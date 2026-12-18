@@ -163,6 +163,10 @@ img {
   max-width: 100%;
 }
 
+.max-width {
+  width: 100%;
+}
+
 section {
   padding-block: 24px;
 }
