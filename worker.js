@@ -27,7 +27,7 @@ export default {
 
         const { data, error } = await resend.emails.send({
           from: "The Greengrocer <onboarding@resend.dev>",
-          to: ["thegreengrocer@myexoticfruit.com"],
+          to: ["jack@myexoticfruit.com"],
           replyTo: email,
           subject: `Website enquiry from ${name}`,
           text:
