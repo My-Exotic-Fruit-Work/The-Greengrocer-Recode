@@ -44,6 +44,12 @@ export default {
             status: 500
           });
         }
+
+        return Response.redirect(
+          `${url.origin}`,
+          303
+        );
+
       } catch (error) {
         console.error(error);
 
