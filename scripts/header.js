@@ -35,7 +35,7 @@ function getNavBar(currentFile, files) {
 
     const path = otherFile.path.includes("/") ? otherFile.path.split("/").at(-2) + "/" : "";
 
-    if (otherFile == currentFile) {
+    if (otherFile.path === currentFile.path) {
       navElements += `<a class="selected-header">${getDisplayName(otherFile)}</a>\n`
       continue;
     }
