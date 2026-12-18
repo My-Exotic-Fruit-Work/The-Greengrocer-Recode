@@ -2,8 +2,11 @@
   "name": "the-greengrocer",
   "version": "1.0.0",
   "description": "a website for The Greengrocer by My Exotic Fruit",
-  "main": "build.js",
+  "main": "worker.js",
   "type": "commonjs",
   "author": "Jack Scales",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "resend": "^6.48.0"
+  }
 }

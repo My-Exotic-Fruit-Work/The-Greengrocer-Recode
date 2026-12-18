@@ -451,17 +451,12 @@ $end-head^
       or use the contact form below!
     </p>
 
-    <!-- contact form from ekm themselves, how kind! -->
-    <form action="?function=FORMMAIL" method="POST">
-      <input name="Name" type="text" value="" placeholder="Name">
-      <input name="EmailAddress" type="email" value="" placeholder="Email Address">
-      <textarea name="Message" type="text" value="" placeholder="Message"></textarea>
+    <form action="/api/send-email" method="POST">
+      <input name="Name" type="text" value="" placeholder="Name" required>
+      <input name="EmailAddress" type="email" value="" placeholder="Email Address" required>
+      <textarea name="Message" type="text" value="" placeholder="Message" required></textarea>
       <button type="submit">Send</button>
-
-      <!-- HIDDEN -->
-      <input name="fieldorder" type="hidden" value="[Name],[EmailAddress],[Message]">
-      <input name="requiredfields" type="hidden" value="[Name],[EmailAddress]"> <input name="subject" type="hidden"
-        value="Email enquiry from your website">
+      <p id="contact-status" role="status" aria-live="polite"></p>
     </form>
   </div>
   <div>
