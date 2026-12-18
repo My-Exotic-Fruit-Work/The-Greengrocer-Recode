@@ -33,16 +33,15 @@ function getNavBar(currentFile, files) {
 
     const redirect = otherFile.head.match(/\$redirect="([^"]*)"\^/);
 
-    // check if the file is the file we are in, and give a special class to be rendered differently if needed
-    const selectedHeader = otherFile.path.split("/")[0] === currentFile.path.split("/")[0] ? ` class="selected-header"` : "";
-
     const path = otherFile.path.includes("/") ? otherFile.path.split("/").at(-2) + "/" : "";
-    // get the relative path to the file
-    const href = otherFile == currentFile ? "" :
-      ` href="${redirect ? redirect[1] : "../".repeat(currentFile.pathCount) + path}"`;
+
+    if (otherFile == currentFile) {
+      navElements += `<a class="selected-header">${getDisplayName(otherFile)}</a>\n`
+      continue;
+    }
 
     // create an `a` tag with the name of the folder containing the index.html
-    navElements += `<b><a${selectedHeader}${href}>${getDisplayName(otherFile)}</a></b>\n`
+    navElements += `<a href="${redirect ? redirect[1] : "../".repeat(currentFile.pathCount) + path}">${getDisplayName(otherFile)}</a>\n`
 
   }
 

@@ -13,9 +13,4 @@
     gap: 24px;
     margin-top: 0;
   }
-
-  .selected-header {
-    text-decoration: none;
-    font-weight: bold;
-  }
 }
