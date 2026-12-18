@@ -44,13 +44,6 @@ export default {
             status: 500
           });
         }
-
-        // Redirect back to the contact page
-        return Response.redirect(
-          `${url.origin}/questions/?sent=1#contact-us`,
-          303
-        );
-
       } catch (error) {
         console.error(error);
 
